@@ -48,7 +48,9 @@ This App may contain links to other sites. If you click on a third-party link, y
 
 **Children’s Privacy**
 
-These Apps do not address anyone under the age of 13\. We do not knowingly collect personally identifiable information from children under 13\. In the case we discover that a child under 13 has provided us with personal information, we immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact us so that we will be able to do necessary actions.
+These apps do not address anyone under the age of 13\. We do not knowingly collect personally identifiable information from children under 13\. In the case we discover that a child under 13 has provided us with personal information, we immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact us so that we will be able to do necessary actions.
+
+*Additional note: If a child wishes to use this app without their information collected, you can obtain the source code and build the `fdroid` variant.*
 
 **Changes to This Privacy Policy**
 
